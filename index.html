@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Socle — l'ERP de la distribution</title>
+<meta name="claude:search" content="Marketing landing page for Socle (DIST ERP), an ERP for wholesale and van-sales distribution businesses. Visitors read about stock, selling, van rounds, invoicing, documents and treasury, browse product mock-ups, switch between French, English and Arabic, and request a demo. Navy and blue product-site look with dashboard and phone mock-ups, similar to a B2B SaaS homepage.">
+<meta name="description" content="Socle relie dépôt, camions, ventes, factures et trésorerie dans un seul ERP pensé pour les distributeurs : tournées, chargements, preuve de livraison, factures sans trou de numérotation, documents en français et en arabe.">
+<meta property="og:title" content="Socle — l'ERP de la distribution">
+<meta property="og:description" content="Du dépôt à la porte du client : stock, tournées, facturation et encaissements dans un seul système.">
+<link rel="icon" href="assets/socle-app-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Socle">
+      <svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#315ee8"/><rect x="15.5" y="15.5" width="15.1" height="15.1" rx="3.4" fill="#fff"/><rect x="33.4" y="15.5" width="15.1" height="15.1" rx="3.4" fill="#c9d6fb"/><rect x="15.5" y="33.4" width="33" height="15.1" rx="3.4" fill="#fff"/></svg>
+      <span>Socle<small>DIST ERP</small></span>
+    </a>
+    <nav class="links" id="links" aria-label="Navigation">
+      <a href="#flux" data-i18n="nav.flow">Le circuit</a>
+      <a href="#modules" data-i18n="nav.modules">Modules</a>
+      <a href="#zoom" data-i18n="nav.product">Produit</a>
+      <a href="#controle" data-i18n="nav.control">Contrôle</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </nav>
+    <div class="nav-act">
+      <div class="lang" role="group" aria-label="Langue">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="ar" aria-pressed="false">ع</button>
+      </div>
+      <a class="btn btn-acc sm" href="#contact" data-i18n="cta.demo">Demander une démo</a>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <p class="kicker" data-i18n="hero.kicker">ERP pour grossistes, distributeurs et vente en camion</p>
+      <h1 data-i18n="hero.title">Du dépôt à la porte du client, toute votre distribution dans un seul système.</h1>
+      <p class="lead" data-i18n="hero.lead">Socle relie le stock, les chargements de camions, les tournées, les factures et l'argent encaissé. Chaque carton est suivi, chaque facture est numérotée sans trou, et chaque soir le camion est rapproché du dépôt.</p>
+      <div class="hero-cta">
+        <a class="btn btn-acc" href="#contact" data-i18n="cta.demo">Demander une démo</a>
+        <a class="btn btn-ghost" href="#flux" data-i18n="cta.tour">Voir le circuit complet</a>
+      </div>
+      <ul class="facts">
+        <li><b>3</b><span data-i18n="hero.f1">langues sur les documents : français, arabe, anglais</span></li>
+        <li><b>69</b><span data-i18n="hero.f2">wilayas et 1 541 communes déjà dans les adresses</span></li>
+        <li><b>0</b><span data-i18n="hero.f3">trou dans la numérotation des factures</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-vis" aria-hidden="true">
+      <div class="app">
+        <div class="app-bar"><i></i><i></i><i></i><span>app.socle / aujourd'hui</span></div>
+        <div class="app-body">
+          <aside class="app-side">
+            <b class="s-logo"></b>
+            <span class="on" data-i18n="m.today">Aujourd'hui</span>
+            <span data-i18n="m.sell">Ventes</span>
+            <span data-i18n="m.stock">Stock</span>
+            <span data-i18n="m.dist">Distribution</span>
+            <span data-i18n="m.inv">Factures</span>
+            <span data-i18n="m.money">Trésorerie</span>
+          </aside>
+          <div class="app-main">
+            <div class="app-h"><strong data-i18n="m.today">Aujourd'hui</strong><em data-i18n="m.period">Ce mois</em></div>
+            <div class="kpis">
+              <div><small data-i18n="k.sales">Ventes du jour</small><b>1 284 500 <u>DA</u></b><i class="up">+8,2 %</i></div>
+              <div><small data-i18n="k.rounds">Tournées en cours</small><b>6 / 8</b><i data-i18n="k.vans">camions</i></div>
+              <div><small data-i18n="k.del">Livraisons</small><b>47 / 62</b><i class="up">76 %</i></div>
+              <div><small data-i18n="k.cash">Encaissé</small><b>912 300 <u>DA</u></b><i data-i18n="k.today">aujourd'hui</i></div>
+            </div>
+            <div class="app-grid">
+              <div class="card chart">
+                <small data-i18n="k.week">Ventes par jour</small>
+                <div class="bars"><i style="--h:46%"></i><i style="--h:62%"></i><i style="--h:55%"></i><i style="--h:78%"></i><i style="--h:70%"></i><i style="--h:88%"></i><i class="now" style="--h:64%"></i></div>
+              </div>
+              <div class="card att">
+                <small data-i18n="k.att">À traiter</small>
+                <p><span class="dot w"></span><span data-i18n="k.a1">3 lots expirent sous 30 jours</span></p>
+                <p><span class="dot d"></span><span data-i18n="k.a2">Écart sur le camion VAN-04</span></p>
+                <p><span class="dot"></span><span data-i18n="k.a3">5 commandes à confirmer</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="phone hero-phone">
+        <div class="ph-top"><b>VAN-02</b><span data-i18n="p.round">Tournée Est</span></div>
+        <div class="ph-prog"><i style="width:64%"></i></div>
+        <p class="ph-meta" data-i18n="p.meta">9 arrêts sur 14 · 64 %</p>
+        <ul class="stops">
+          <li class="ok"><b>Supérette El Amel</b><span data-i18n="p.del">Livré</span></li>
+          <li class="ok"><b>Alimentation Benali</b><span data-i18n="p.del">Livré</span></li>
+          <li class="pp"><b>Mini-market Nour</b><span data-i18n="p.post">Reporté</span></li>
+          <li class="cur"><b>Épicerie du Centre</b><span data-i18n="p.next">En cours</span></li>
+        </ul>
+      </div>
+
+      <div class="float-inv">
+        <div class="qr"></div>
+        <div><b>FAC-2026-00412</b><span data-i18n="h.issued">Facture émise · partagée par WhatsApp</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="wrap sample" data-i18n="hero.sample">Écrans et chiffres d'exemple.</p>
+</section>
+
+<!-- WHO -->
+<section class="who">
+  <div class="wrap">
+    <p data-i18n="who.t">Conçu pour les métiers qui livrent tous les jours</p>
+    <ul>
+      <li data-i18n="who.1">Boissons et eaux</li>
+      <li data-i18n="who.2">Agroalimentaire</li>
+      <li data-i18n="who.3">Produits laitiers et frais</li>
+      <li data-i18n="who.4">Hygiène et entretien</li>
+      <li data-i18n="who.5">Confiserie et biscuiterie</li>
+      <li data-i18n="who.6">Parapharmacie</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PAIN -> GAIN -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 data-i18n="pain.t">Fini le carnet du chauffeur, le fichier Excel du dépôt et les appels du soir.</h2>
+      <p data-i18n="pain.l">Quand chaque service tient ses propres chiffres, l'argent et le stock se perdent entre les deux. Socle donne à tout le monde la même version des faits.</p>
+    </div>
+    <div class="pain">
+      <div class="pain-row"><p class="before" data-i18n="pain.b1">« Combien de cartons sont vraiment dans le camion ? »</p><p class="after" data-i18n="pain.a1">Le chargement est un document validé : le stock quitte le dépôt, entre dans le camion, et chaque vente le fait baisser.</p></div>
+      <div class="pain-row"><p class="before" data-i18n="pain.b2">« La facture 418 a disparu, la 419 a été modifiée. »</p><p class="after" data-i18n="pain.a2">Une facture émise ne peut plus être changée, et le numéro n'est attribué qu'à l'émission : aucun trou, aucune retouche.</p></div>
+      <div class="pain-row"><p class="before" data-i18n="pain.b3">« Le chauffeur dit qu'il manque 12 packs. »</p><p class="after" data-i18n="pain.a3">Le rapprochement du soir compare ce qui est rentré à ce qui devait rentrer. Les écarts sont revus, imputés ou passés en perte selon votre règle.</p></div>
+      <div class="pain-row"><p class="before" data-i18n="pain.b4">« Qui a accordé 20 % de remise à ce client ? »</p><p class="after" data-i18n="pain.a4">Chaque rôle a sa remise maximale, et chaque action sensible est journalisée avec son auteur.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="sec sunk" id="flux">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 data-i18n="flow.t">Un seul circuit, de l'achat jusqu'à l'encaissement.</h2>
+      <p data-i18n="flow.l">Chaque étape crée le document suivant. Rien n'est ressaisi, et le stock comme l'argent bougent au bon moment.</p>
+    </div>
+    <ol class="flow" id="flow" role="tablist" aria-label="Circuit">
+      <li><button type="button" role="tab" aria-selected="true" data-step="0"><i></i><span data-i18n="fl.1">Achat</span></button></li>
+      <li><button type="button" role="tab" aria-selected="false" data-step="1"><i></i><span data-i18n="fl.2">Réception</span></button></li>
+      <li><button type="button" role="tab" aria-selected="false" data-step="2"><i></i><span data-i18n="fl.3">Commande</span></button></li>
+      <li><button type="button" role="tab" aria-selected="false" data-step="3"><i></i><span data-i18n="fl.4">Chargement</span></button></li>
+      <li><button type="button" role="tab" aria-selected="false" data-step="4"><i></i><span data-i18n="fl.5">Tournée</span></button></li>
+      <li><button type="button" role="tab" aria-selected="false" data-step="5"><i></i><span data-i18n="fl.6">Facture</span></button></li>
+      <li><button type="button" role="tab" aria-selected="false" data-step="6"><i></i><span data-i18n="fl.7">Encaissement</span></button></li>
+      <li><button type="button" role="tab" aria-selected="false" data-step="7"><i></i><span data-i18n="fl.8">Rapprochement</span></button></li>
+    </ol>
+    <div class="flow-panels">
+      <article class="fp on"><b>BC-00187</b><h3 data-i18n="fp.1t">Bon de commande fournisseur</h3><p data-i18n="fp.1">Articles en stock, frais et équipements sur une même commande. Le prix se saisit par unité ou par colis, et le total reste juste.</p></article>
+      <article class="fp"><b>GR-00211</b><h3 data-i18n="fp.2t">Réception au dépôt</h3><p data-i18n="fp.2">Le stock entre en une seule opération, avec les lots et dates de péremption du fournisseur. La commande se met à jour toute seule.</p></article>
+      <article class="fp"><b>CV-01452</b><h3 data-i18n="fp.3t">Commande client</h3><p data-i18n="fp.3">Prix tiré de la liste du groupe de clients, remises par ligne et sur le document. À la confirmation, la marchandise est réservée.</p></article>
+      <article class="fp"><b>CH-00093</b><h3 data-i18n="fp.4t">Chargement du camion</h3><p data-i18n="fp.4">Le dépôt prépare, le chauffeur confirme ce qu'il reçoit. Les lots qui expirent en premier partent en premier, les lots périmés restent au dépôt.</p></article>
+      <article class="fp"><b>MS-00058</b><h3 data-i18n="fp.5t">Mission de livraison</h3><p data-i18n="fp.5">Arrêts ordonnés, livraisons, reports avec nouvelle date, échecs avec motif (absent, refus, fermé). Vente directe depuis le camion possible.</p></article>
+      <article class="fp"><b>FAC-2026-00412</b><h3 data-i18n="fp.6t">Facture et avoir</h3><p data-i18n="fp.6">Facturé à la livraison ou à la commande, au choix, client par client. La facture garde les numéros des bons de livraison.</p></article>
+      <article class="fp"><b>RC-00731</b><h3 data-i18n="fp.7t">Encaissement</h3><p data-i18n="fp.7">Un reçu peut régler plusieurs factures. L'argent arrive sur une caisse ou un compte bancaire, et le solde client se met à jour.</p></article>
+      <article class="fp"><b>RP-00058</b><h3 data-i18n="fp.8t">Rapprochement du camion</h3><p data-i18n="fp.8">Retour au dépôt, comptage, écarts. Le relevé de mission est figé à la clôture et archivé en PDF.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- MODULES BENTO -->
+<section class="sec" id="modules">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 data-i18n="mod.t">Tous les modules d'un distributeur, déjà reliés entre eux.</h2>
+      <p data-i18n="mod.l">Activez ce dont vous avez besoin. Les camions sont optionnels : un dépôt qui ne vend qu'au comptoir fonctionne aussi.</p>
+    </div>
+    <div class="bento">
+      <article class="tile big dist">
+        <h3 data-i18n="b.dist">Distribution et camions</h3>
+        <p data-i18n="b.distp">Chaque camion est un dépôt mobile rattaché à son dépôt principal. Chargements, retours, rapprochements, écarts et papiers du véhicule (assurance, contrôle, entretien) suivis avec alerte.</p>
+        <div class="vans" aria-hidden="true">
+          <div><b>VAN-01</b><span class="pill ok" data-i18n="v.road">En tournée</span><i style="--w:72%"></i></div>
+          <div><b>VAN-02</b><span class="pill ok" data-i18n="v.road">En tournée</span><i style="--w:64%"></i></div>
+          <div><b>VAN-03</b><span class="pill" data-i18n="v.depot">Au dépôt</span><i style="--w:0%"></i></div>
+          <div><b>VAN-04</b><span class="pill warn" data-i18n="v.gap">Écart à revoir</span><i style="--w:100%"></i></div>
+        </div>
+      </article>
+      <article class="tile big stock">
+        <h3 data-i18n="b.stock">Stock, lots et péremption</h3>
+        <p data-i18n="b.stockp">Multi-dépôts, colisage (carton, pack, palette), réservations. Le disponible est toujours calculé : en stock moins réservé.</p>
+        <div class="lots" aria-hidden="true">
+          <div><span>L-2611</span><b data-i18n="l.1">Expire dans 12 j</b><em class="warn"></em></div>
+          <div><span>L-2702</span><b data-i18n="l.2">Expire dans 48 j</b><em></em></div>
+          <div><span>L-2755</span><b data-i18n="l.3">Expire dans 96 j</b><em></em></div>
+        </div>
+      </article>
+      <article class="tile"><h3 data-i18n="b.sell">Ventes</h3><p data-i18n="b.sellp">Clients en arborescence de groupes et territoires, devis, commandes, listes de prix et niveaux de prix, remises contrôlées, retours clients.</p></article>
+      <article class="tile"><h3 data-i18n="b.inv">Facturation</h3><p data-i18n="b.invp">Séries par dépôt, numérotation sans trou, factures émises verrouillées, avoirs liés, montant en toutes lettres.</p></article>
+      <article class="tile"><h3 data-i18n="b.buy">Achats</h3><p data-i18n="b.buyp">Commandes fournisseurs, réceptions, factures d'achat, registre des équipements achetés.</p></article>
+      <article class="tile"><h3 data-i18n="b.docs">Documents</h3><p data-i18n="b.docsp">Modèles en français, arabe et anglais, A4 et tickets 80 / 56 mm, cachet, QR de vérification, lien public et partage WhatsApp.</p></article>
+      <article class="tile"><h3 data-i18n="b.money">Trésorerie</h3><p data-i18n="b.moneyp">Caisses et comptes bancaires, dépenses, recettes, virements, rapprochement bancaire et export pour le comptable.</p></article>
+      <article class="tile"><h3 data-i18n="b.dash">Tableaux de bord</h3><p data-i18n="b.dashp">Une page « Aujourd'hui » différente pour la direction, les commerciaux et les chauffeurs, selon ce que chacun a le droit de voir.</p></article>
+      <article class="tile"><h3 data-i18n="b.auto">Automatisation</h3><p data-i18n="b.autop">Commandes récurrentes quotidiennes, hebdomadaires ou mensuelles, « recréer » en un clic, dépenses récurrentes.</p></article>
+      <article class="tile"><h3 data-i18n="b.imp">Import de données</h3><p data-i18n="b.impp">Articles, colis, clients, fournisseurs, stock et soldes d'ouverture depuis Excel ou CSV, vérifiés avant d'être enregistrés.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT TABS -->
+<section class="sec sunk" id="zoom">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 data-i18n="z.t">Regardez de plus près.</h2>
+      <p data-i18n="z.l">Des écrans calmes et denses, pensés pour ceux qui les utilisent toute la journée.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Produit" id="tabs">
+      <button type="button" role="tab" aria-selected="true" aria-controls="t0" id="tb0" data-i18n="z.1">Tournées</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="t1" id="tb1" data-i18n="z.2">Stock et lots</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="t2" id="tb2" data-i18n="z.3">Facturation</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="t3" id="tb3" data-i18n="z.4">Documents</button>
+    </div>
+
+    <div class="tp on" role="tabpanel" id="t0" aria-labelledby="tb0">
+      <div class="tp-txt">
+        <h3 data-i18n="t0.t">Chaque arrêt a un résultat, chaque soir a un rapport.</h3>
+        <ul class="ticks">
+          <li data-i18n="t0.1">Mission ordonnée par arrêt, imprimable en feuille de route.</li>
+          <li data-i18n="t0.2">Livré, reporté avec nouvelle date, ou échoué avec motif : chaque tentative est gardée.</li>
+          <li data-i18n="t0.3">Preuve de livraison et position GPS sur le bon de livraison.</li>
+          <li data-i18n="t0.4">Rapport de fin de tournée et performance par chauffeur.</li>
+        </ul>
+      </div>
+      <div class="shot" aria-hidden="true">
+        <div class="sh-h"><b>MS-00058 · VAN-02</b><span class="pill ok" data-i18n="t0.s">En cours</span></div>
+        <table class="mini">
+          <thead><tr><th>#</th><th data-i18n="c.cust">Client</th><th data-i18n="c.status">Résultat</th><th data-i18n="c.amt">Montant</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Supérette El Amel</td><td><span class="pill ok" data-i18n="p.del">Livré</span></td><td>48 600</td></tr>
+            <tr><td>2</td><td>Alimentation Benali</td><td><span class="pill ok" data-i18n="p.del">Livré</span></td><td>31 250</td></tr>
+            <tr><td>3</td><td>Mini-market Nour</td><td><span class="pill warn" data-i18n="p.post">Reporté</span></td><td>—</td></tr>
+            <tr><td>4</td><td>Café Ezzouhour</td><td><span class="pill bad" data-i18n="p.abs">Absent</span></td><td>—</td></tr>
+            <tr><td>5</td><td>Épicerie du Centre</td><td><span class="pill acc" data-i18n="p.next">En cours</span></td><td>…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tp" role="tabpanel" id="t1" aria-labelledby="tb1" hidden>
+      <div class="tp-txt">
+        <h3 data-i18n="t1.t">Le bon lot part toujours en premier.</h3>
+        <ul class="ticks">
+          <li data-i18n="t1.1">Sorties au premier lot qui expire, automatiquement.</li>
+          <li data-i18n="t1.2">Lots périmés refusés pour la vente et le chargement des camions.</li>
+          <li data-i18n="t1.3">Stock en carton, pack ou unité : le prix reste calculé sur l'unité de base.</li>
+          <li data-i18n="t1.4">Disponible = en stock − réservé, par article et par dépôt.</li>
+        </ul>
+      </div>
+      <div class="shot" aria-hidden="true">
+        <div class="sh-h"><b data-i18n="t1.h">Eau minérale 1,5 L · pack de 6</b><span class="pill" data-i18n="t1.d">Dépôt central</span></div>
+        <div class="avail">
+          <div><small data-i18n="t1.on">En stock</small><b>2 340</b></div>
+          <div><small data-i18n="t1.res">Réservé</small><b>420</b></div>
+          <div class="acc"><small data-i18n="t1.av">Disponible</small><b>1 920</b></div>
+        </div>
+        <table class="mini">
+          <thead><tr><th data-i18n="c.lot">Lot</th><th data-i18n="c.exp">Péremption</th><th data-i18n="c.qty">Qté</th></tr></thead>
+          <tbody>
+            <tr><td>L-2611</td><td><span class="pill warn">24/12/2026</span></td><td>360</td></tr>
+            <tr><td>L-2702</td><td>29/01/2027</td><td>1 080</td></tr>
+            <tr><td>L-2755</td><td>18/03/2027</td><td>900</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tp" role="tabpanel" id="t2" aria-labelledby="tb2" hidden>
+      <div class="tp-txt">
+        <h3 data-i18n="t2.t">Une facture émise est définitive.</h3>
+        <ul class="ticks">
+          <li data-i18n="t2.1">Le numéro est attribué à l'émission, dans la même transaction : jamais de trou.</li>
+          <li data-i18n="t2.2">Une facture émise et ses lignes sont protégées jusque dans la base de données.</li>
+          <li data-i18n="t2.3">Les corrections passent par un avoir lié à la facture ou à une ligne.</li>
+          <li data-i18n="t2.4">Séries par type et par dépôt, préfixe et format libres, remise à zéro annuelle.</li>
+        </ul>
+      </div>
+      <div class="shot" aria-hidden="true">
+        <div class="sh-h"><b>FAC-2026-00412</b><span class="pill ok" data-i18n="t2.s">Émise</span></div>
+        <div class="inv-lines">
+          <p><span data-i18n="t2.l1">Eau minérale 1,5 L × 120 packs</span><b>43 200,00</b></p>
+          <p><span data-i18n="t2.l2">Jus d'orange 1 L × 40 cartons</span><b>38 400,00</b></p>
+          <p class="sub"><span data-i18n="t2.disc">Remise 5 %</span><b>− 4 080,00</b></p>
+          <p class="tot"><span data-i18n="t2.tot">Total HT</span><b>77 520,00 DA</b></p>
+        </div>
+        <p class="lock" data-i18n="t2.lock">Verrouillée · BL-00981, BL-00984</p>
+      </div>
+    </div>
+
+    <div class="tp" role="tabpanel" id="t3" aria-labelledby="tb3" hidden>
+      <div class="tp-txt">
+        <h3 data-i18n="t3.t">Vos documents, dans la langue de votre client.</h3>
+        <ul class="ticks">
+          <li data-i18n="t3.1">Modèles modifiables en français, arabe et anglais.</li>
+          <li data-i18n="t3.2">A4, ticket 80 mm et 56 mm pour le comptoir et le camion.</li>
+          <li data-i18n="t3.3">Lien public sécurisé et QR code pour vérifier l'authenticité d'un document.</li>
+          <li data-i18n="t3.4">Envoi par WhatsApp en un geste, archive PDF de chaque document émis.</li>
+        </ul>
+      </div>
+      <div class="shot docs" aria-hidden="true">
+        <div class="paper"><b>FACTURE</b><span>FAC-2026-00412</span><i></i><i></i><i class="s"></i><div class="qr"></div></div>
+        <div class="paper ar" dir="rtl"><b>فاتورة</b><span>FAC-2026-00412</span><i></i><i></i><i class="s"></i><div class="qr"></div></div>
+        <div class="paper tk"><b>TICKET</b><span>80 mm</span><i></i><i class="s"></i><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIELD -->
+<section class="sec field">
+  <div class="wrap field-in">
+    <div class="phone big" aria-hidden="true">
+      <div class="ph-top"><b data-i18n="f.stop">Arrêt 5 / 14</b><span>VAN-02</span></div>
+      <h4>Épicerie du Centre</h4>
+      <p class="ph-meta">Cité 200 logements · Sétif</p>
+      <ul class="lines">
+        <li><span data-i18n="f.l1">Eau 1,5 L · pack 6</span><b>× 20</b></li>
+        <li><span data-i18n="f.l2">Jus orange 1 L · carton 12</span><b>× 4</b></li>
+        <li><span data-i18n="f.l3">Lait UHT 1 L · pack 6</span><b>× 6</b></li>
+      </ul>
+      <div class="ph-tot"><span data-i18n="f.tot">À encaisser</span><b>12 480 DA</b></div>
+      <div class="ph-btns"><span class="b1" data-i18n="f.ok">Livré</span><span data-i18n="f.post">Reporter</span><span data-i18n="f.fail">Échec</span></div>
+    </div>
+    <div class="field-txt">
+      <h2 data-i18n="f.t">Le chauffeur a sur son téléphone exactement ce qu'il lui faut.</h2>
+      <p class="lead" data-i18n="f.l">Son camion, son stock, sa tournée. Il confirme son chargement, livre et encaisse. Il ne voit rien d'autre, et ne peut pas rapprocher son propre camion.</p>
+      <ul class="ticks">
+        <li data-i18n="f.1">Stock du camion en temps réel, vente directe depuis le camion.</li>
+        <li data-i18n="f.2">Arrêt par arrêt : livré, reporté ou échoué avec motif, chaque tentative est gardée.</li>
+                <li><span data-i18n="f.4">Application installable, saisie hors connexion et envoi automatique au retour du réseau</span> <span class="soon" data-i18n="soon">Bientôt</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CONTROL (dark band) -->
+<section class="sec dark" id="controle">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 data-i18n="c.t">Le contrôle est dans le système, pas dans un classeur.</h2>
+      <p data-i18n="c.l">Socle part du principe que tout est interdit tant que ce n'est pas accordé. Personne ne voit ni ne fait plus que ce que son rôle permet.</p>
+    </div>
+    <div class="ctrl">
+      <article><h3 data-i18n="c.1t">Droits par action</h3><p data-i18n="c.1">Lire, créer, modifier, valider, annuler : chaque action de chaque écran s'accorde séparément, rôle par rôle.</p></article>
+      <article><h3 data-i18n="c.2t">Périmètre par dépôt</h3><p data-i18n="c.2">Un magasinier ne voit que son dépôt, un chauffeur que son camion. Le filtre est appliqué dans la base, pas à l'écran.</p></article>
+      <article><h3 data-i18n="c.3t">Journal d'audit</h3><p data-i18n="c.3">Chaque changement sensible est enregistré avec son auteur, dans la même transaction que le changement lui-même.</p></article>
+      <article><h3 data-i18n="c.4t">Remises plafonnées</h3><p data-i18n="c.4">Chaque rôle a une remise maximale. Une ligne offerte demande un droit spécifique.</p></article>
+      <article><h3 data-i18n="c.5t">Sessions sûres</h3><p data-i18n="c.5">Sessions révocables immédiatement, mots de passe protégés, tentatives de connexion limitées.</p></article>
+      <article><h3 data-i18n="c.6t">Vos réglages, vos règles</h3><p data-i18n="c.6">Écart de camion revu, imputé au chauffeur ou passé en perte ; stock négatif interdit, toléré ou signalé : c'est vous qui choisissez.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- LOCAL -->
+<section class="sec">
+  <div class="wrap local">
+    <div class="sec-h left">
+      <h2 data-i18n="lo.t">Pensé pour la distribution en Algérie.</h2>
+      <p data-i18n="lo.l">Les détails qui comptent au quotidien sont déjà là, sans développement spécifique.</p>
+    </div>
+    <ul class="loc">
+      <li><b>FR · ع · EN</b><span data-i18n="lo.1">Interface en français et en anglais, documents aussi en arabe, montant en toutes lettres dans les trois langues.</span></li>
+      <li><b data-i18n="lo.2t">Wilayas et communes</b><span data-i18n="lo.2">Le découpage administratif officiel est intégré aux adresses clients et fournisseurs.</span></li>
+      <li><b>DA</b><span data-i18n="lo.3">Montants arrondis une fois par ligne, totaux toujours égaux à la somme des lignes.</span></li>
+      <li><b>80 · 56 mm</b><span data-i18n="lo.4">Tickets thermiques pour le comptoir et l'imprimante embarquée.</span></li>
+      <li><b>WhatsApp</b><span data-i18n="lo.5">Bon de livraison ou facture envoyé au client avec un lien sécurisé.</span></li>
+      <li><b data-i18n="lo.6t">Tarifs par client</b><span data-i18n="lo.6">Listes de prix par groupe de clients, et niveaux de prix (gros, détail…).</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ROLES -->
+<section class="sec sunk">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 data-i18n="r.t">Chacun ouvre Socle et trouve son travail du jour.</h2>
+    </div>
+    <div class="roles">
+      <article><h3 data-i18n="r.1t">Direction</h3><p data-i18n="r.1">Ventes, encaissements, tournées et alertes du jour sur une page. Performance des chauffeurs.</p></article>
+      <article><h3 data-i18n="r.2t">Commerciaux</h3><p data-i18n="r.2">Clients, devis, commandes et prix applicables, dans la limite de remise de leur rôle.</p></article>
+      <article><h3 data-i18n="r.3t">Dépôt</h3><p data-i18n="r.3">Réceptions, préparation des chargements, retours, rapprochements et inventaires.</p></article>
+      <article><h3 data-i18n="r.4t">Chauffeurs-livreurs</h3><p data-i18n="r.4">Leur camion, leur stock et leur tournée, rien de plus.</p></article>
+      <article><h3 data-i18n="r.5t">Comptabilité</h3><p data-i18n="r.5">Factures, avoirs, encaissements, caisses et banques, export prêt pour le cabinet comptable.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- GO LIVE -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 data-i18n="g.t">Démarrer sans tout ressaisir.</h2>
+      <p data-i18n="g.l">Vos fichiers existants deviennent votre point de départ.</p>
+    </div>
+    <ol class="steps">
+      <li><h3 data-i18n="g.1t">Importer</h3><p data-i18n="g.1">Articles, colisage, clients, fournisseurs, stock et soldes d'ouverture depuis Excel. Chaque ligne est vérifiée avant l'import, et réimporter le même fichier ne crée pas de doublon.</p></li>
+      <li><h3 data-i18n="g.2t">Configurer</h3><p data-i18n="g.2">Dépôts, camions, séries de factures, listes de prix et rôles. Chaque module a une seule page de configuration.</p></li>
+      <li><h3 data-i18n="g.3t">Lancer</h3><p data-i18n="g.3">Premier chargement, première tournée, première facture. Vos équipes apprennent sur leurs propres données.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec sunk" id="faq">
+  <div class="wrap faq-in">
+    <div class="sec-h left"><h2 data-i18n="q.t">Questions fréquentes</h2></div>
+    <div class="faq">
+      <details><summary data-i18n="q.1">Faut-il avoir des camions pour utiliser Socle ?</summary><p data-i18n="q.1a">Non. Le module Distribution est optionnel. Un grossiste qui vend au dépôt utilise le stock, les ventes, la facturation et la trésorerie sans jamais créer de camion.</p></details>
+      <details><summary data-i18n="q.2">Peut-on reprendre nos données actuelles ?</summary><p data-i18n="q.2a">Oui. Articles, colisage, clients, fournisseurs, stock d'ouverture et soldes clients et fournisseurs s'importent depuis Excel ou CSV, avec un modèle à télécharger pour chaque type.</p></details>
+      <details><summary data-i18n="q.3">Les factures sont-elles conformes ?</summary><p data-i18n="q.3a">La numérotation est continue et sans trou, et une facture émise ne peut plus être modifiée. Les paramètres fiscaux (TVA, droit de timbre) sont réglés avec votre comptable lors de la mise en place.</p></details>
+      <details><summary data-i18n="q.4">Qui voit quoi ?</summary><p data-i18n="q.4a">Vous décidez, action par action et rôle par rôle. Un chauffeur ne voit que son camion, un magasinier que son dépôt. Rien n'est accordé par défaut.</p></details>
+      <details><summary data-i18n="q.5">Fonctionne-t-il sur téléphone ?</summary><p data-i18n="q.5a">Oui. Socle s'utilise dans le navigateur, sur ordinateur comme sur téléphone, et une application installable avec saisie hors connexion est en préparation.</p></details>
+      <details><summary data-i18n="q.6">Où sont hébergées nos données ?</summary><p data-i18n="q.6a">Sur un serveur dédié à votre entreprise, avec une base PostgreSQL. Nous en parlons ensemble pendant la démo selon vos contraintes.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="cta" id="contact">
+  <div class="wrap cta-in">
+    <div>
+      <h2 data-i18n="ct.t">Voyez votre propre circuit dans Socle.</h2>
+      <p data-i18n="ct.l">Dites-nous comment vous distribuez. Nous préparons une démo avec vos dépôts, vos camions et vos produits.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label><span data-i18n="fm.name">Nom</span><input id="f-name" name="name" required autocomplete="name"></label>
+      <label><span data-i18n="fm.co">Entreprise</span><input id="f-co" name="company" required autocomplete="organization"></label>
+      <label><span data-i18n="fm.phone">Téléphone</span><input id="f-phone" name="phone" type="tel" required autocomplete="tel"></label>
+      <label><span data-i18n="fm.vans">Nombre de camions</span>
+        <select id="f-vans" name="vans">
+          <option value="0" data-i18n="fm.v0">Aucun</option>
+          <option value="1-3">1 – 3</option>
+          <option value="4-10">4 – 10</option>
+          <option value="10+">10 +</option>
+        </select>
+      </label>
+      <button class="btn btn-acc" type="submit" data-i18n="cta.demo">Demander une démo</button>
+      <p class="form-msg" id="form-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#top"><svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#315ee8"/><rect x="15.5" y="15.5" width="15.1" height="15.1" rx="3.4" fill="#fff"/><rect x="33.4" y="15.5" width="15.1" height="15.1" rx="3.4" fill="#c9d6fb"/><rect x="15.5" y="33.4" width="33" height="15.1" rx="3.4" fill="#fff"/></svg><span>Socle<small>DIST ERP</small></span></a>
+    <nav aria-label="Pied de page">
+      <a href="#flux" data-i18n="nav.flow">Le circuit</a>
+      <a href="#modules" data-i18n="nav.modules">Modules</a>
+      <a href="#controle" data-i18n="nav.control">Contrôle</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" data-i18n="cta.demo">Demander une démo</a>
+    </nav>
+    <p data-i18n="foot">© 2026 Socle. L'ERP de la distribution.</p>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
