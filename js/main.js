@@ -1,6 +1,6 @@
 {
   /* Where the demo form sends requests. Change this to your own address. */
-  const CONTACT_EMAIL = 'contact@example.com';
+  const CONTACT_EMAIL = 'ramiamine.bachagha@gmail.com';
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];

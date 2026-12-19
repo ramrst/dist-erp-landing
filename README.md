@@ -25,7 +25,7 @@ RESEARCH.md      landing-page research and the design decisions taken from it
 ## Editing
 
 - Text: change the French in `index.html`, then the same `data-i18n` key in `js/i18n.js` for English and Arabic.
-- Demo form: set `CONTACT_EMAIL` at the top of `js/main.js`. The form opens the visitor's mail app with the request filled in; there is no server.
+- Demo form: requests go to `CONTACT_EMAIL` at the top of `js/main.js`. The form opens the visitor's mail app with the request filled in; there is no server.
 - Colours and fonts come from the Socle design system tokens (`docs/design-system/tokens` in the ERP repo).
 
 ## Deploy
